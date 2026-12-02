@@ -1,4 +1,4 @@
-// Moondrop-only USB device configuration.
+// USB device configuration.
 // Shared chipset vendor IDs are not proof that a device is made by Moondrop.
 // The connector therefore requires an explicit productName match in this registry.
 

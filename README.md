@@ -5,6 +5,32 @@
 A JavaScript/TypeScript library for connecting to, reading, and writing Moondrop DAC configurations via WebHID.
 Runs in browsers that support WebHID.
 
+## Supported devices
+
+| Name | Protocol | Status |
+| --- | --- | --- |
+| Old Fashioned | Legacy | Supported |
+| Rays | Native | Supported |
+| Marigold | Native | Supported |
+| MOONDROP Marigold | Native | Supported |
+| FreeDSP Pro | Native | Supported |
+| MOONRIVER 3 | Native | Supported |
+| FreeDSP Mini | Native | Supported |
+| FreeDSP | Conexant | Supported |
+| DAWN PRO2 | Native | Supported |
+| Echo A | Native | Supported |
+| ECHO-B | Conexant | Supported |
+| AG Rays | Native | Supported |
+| DHA15 | Native | Supported |
+| Deco Audio System | Native | Supported |
+| INN Deco75-DH Audio | Native | Supported |
+| ddHiFi DSP IEM - Memory | Native | Supported |
+| MD-QT-042 | WalkPlay | Experimental |
+| MOONDROP HiFi with PD | WalkPlay | Experimental |
+| DAWN PRO 2 | WalkPlay | Supported |
+| CDSP | KTMicro | Supported |
+| Chu2 DSP | KTMicro | Supported |
+
 ## Setup
 
 ### GitHub Packages
@@ -83,12 +109,6 @@ document.querySelector('#save').onclick = async () => {
 document.querySelector('#disconnect').onclick = () =>
   dac.disconnect().catch(console.error);
 ```
-
-## Notes
-
-- The example writes one EQ band at 1000 Hz with a 3 dB reduction. All other bands are reset to their defaults.
-- Some devices do not support reading configuration. Check `dac.device.limits` for the supported limits.
-- Reduce the volume before testing. A successful write command does not guarantee that the data was saved correctly; read it back if the device supports it.
 
 ## Development and release
 
